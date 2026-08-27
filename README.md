@@ -1,9 +1,20 @@
 ---
 author: Adam Leaché, Remco Bouckaert
-level: Intermediate
 title: Species Trees and Species Delimitation with SNAPPER
 subtitle: Analyzing SNP or AFLP data
-beastversion: 2.7.x
+beastversion_tutorial: 2.7.x
+workflow: Advanced analysis
+status: current
+keywords:
+- multispecies coalescent
+- species delimitation
+- marginal likelihood
+- SNP data
+packages:
+- snapper
+domains:
+- population genetics
+- macroevolution
 ---
 
 
